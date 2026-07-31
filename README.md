@@ -25,11 +25,15 @@ Vehicle-Rental-System/
 ├── src/
 │   ├── Main.java
 │   ├── Vehicle.java
+|   ├── VehicleInventory.java
 │   ├── Car.java
 │   ├── Bike.java
+│   ├── Bus.java
 │   ├── Customer.java
 │   ├── RentalService.java
-│   └── Rental.java
+│   | Rental.java
+│   ├── EmailService.java
+│   └── PaymentGateway.java
 ├── README.md
 └── LICENSE
 ```
